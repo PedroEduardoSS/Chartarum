@@ -1,0 +1,9 @@
+[project]
+name = "chartarum"
+version = "0.1.0"
+description = "Vila pixelada top-down em Arcade com NPCs, minimapa e minijogo de cartas"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "arcade>=3.3.3",
+]
